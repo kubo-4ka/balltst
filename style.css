@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+  --fg: #e8f6ff;
+  --bg: #0e0f12;
+  --accent: #39c5ff;
+}
+html, body {
+  margin: 0; padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg); color: var(--fg);
+  display: flex; flex-direction: column; align-items: center;
+}
+.ui {
+  width: 100%; margin: 10px auto;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.ui .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+button {
+  padding: 10px 14px; font-size: 16px;
+  border-radius: 10px; border: 1px solid #2b2f36;
+  background: #171a1f; color: var(--fg); cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+canvas {
+  flex: 1; width: 100%; height: auto;
+  background: #16181d; border-top: 2px solid #2b2f36;
+}
+.menu {
+  position: absolute; top: 60px; right: 10px;
+  background: #222; border: 1px solid #555;
+  padding: 10px; border-radius: 8px;
+  display: flex; flex-direction: column; gap: 8px;
+  max-width: 80vw;
+}
+.menu.hidden { display: none; }
+.menu label, .menu legend { font-size: 14px; }
+input[type=range] { width: 200px; }

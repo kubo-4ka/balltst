@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pinball Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ui">
+    <div class="row">
+      <button id="btnLaunch">再発射</button>
+      <button id="btnMenu">☰ 設定</button>
+    </div>
+  </div>
+
+  <!-- ハンバーガーメニュー -->
+  <div id="menuPanel" class="menu hidden">
+    <h3>パラメータ設定</h3>
+    <fieldset>
+      <legend>重力モード</legend>
+      <label><input type="radio" name="gravityMode" value="down" checked> 下方向</label>
+      <label><input type="radio" name="gravityMode" value="tilt"> 傾き</label>
+    </fieldset>
+
+    <label>反発 e:
+      <input id="restInput" type="range" min="0" max="1" step="0.05" value="0.7">
+      <span id="restVal">0.7</span>
+    </label>
+    <label>空気抵抗 A:
+      <input id="airInput" type="range" min="0" max="1" step="0.02" value="0.1">
+      <span id="airVal">0.1</span>
+    </label>
+    <label>重力 g:
+      <input id="gravInput" type="range" min="0" max="3000" step="50" value="800">
+      <span id="gravVal">800</span>
+    </label>
+    <label>初速 speed:
+      <input id="speedInput" type="range" min="50" max="2000" step="10" value="200">
+      <span id="speedVal">200</span>
+    </label>
+    <label>ボール半径 r:
+      <input id="radInput" type="range" min="5" max="30" step="1" value="12">
+      <span id="radVal">12</span>
+    </label>
+    <label>円壁半径 R:
+      <input id="wallInput" type="range" min="50" max="200" step="5" value="150">
+      <span id="wallVal">150</span>
+    </label>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
